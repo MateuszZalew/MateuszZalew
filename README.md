@@ -33,5 +33,5 @@ After several years of working with web technologies, I decided to transition in
 
 ## 📫 Contact
 
-- [LinkedIn](https://www.linkedin.com/in/mateusz-zalewski-327862197)
+- [LinkedIn](https://www.linkedin.com/in/mateusz-zalew/)
 - Email: zalewmat31@gmail.com
