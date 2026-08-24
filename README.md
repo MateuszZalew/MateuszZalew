@@ -29,7 +29,7 @@ After several years of working with web technologies, I decided to transition in
 
 ## Projects
 
-[in progress]
+[Malware Traffic Analysis](https://github.com/MateuszZalew/malware-traffic-analysis) - A hands-on project analyzing a malware infection using Wireshark and network traffic analysis
 
 ## 📫 Contact
 
