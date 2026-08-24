@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hello 👋
 
-<!--
-**MateuszZalew/MateuszZalew** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Mateusz, a Frontend Developer transitioning into Cybersecurity.
 
-Here are some ideas to get you started:
+After several years of working with web technologies, I decided to transition into Cybersecurity and develop my skills in this field. I recently earned the CompTIA Security+ certification and I'm continuing to develop my cybersecurity skills through both theoretical learning and practical experience gained from hands-on labs and personal projects, which you can find in my [Projects](#projects).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📘 Currently Learning
+
+- SOC Analyst skills
+- Network Traffic Analysis
+- Digital Forensics
+- Incident Response
+- Threat Detection & Analysis
+
+## 🛠️ Tools & Technologies
+
+### Cybersecurity
+- Wireshark
+- Splunk
+- Windows/Linux
+
+### Development
+- TypeScript
+- React
+- Next.js
+- Node.js
+- Figma
+- Git
+
+## Projects
+
+[in progress]
+
+## 📫 Contact
+
+- [LinkedIn](https://www.linkedin.com/in/mateusz-zalewski-327862197)
+- Email: zalewmat31@gmail.com
