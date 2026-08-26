@@ -15,13 +15,13 @@ After several years of working with web technologies, I decided to transition in
 ## Projects
 
 ### 🛡️ Home SOC Lab - Wazuh + pfSense + Kali Linux
-Security monitoring environment with centralized logging, custom Wazuh decoders, detection rules, and firewall event analysis.
+Security monitoring environment with centralized logging, custom Wazuh decoders, detection rules, and firewall event analysis.</br>
 **Tech:** Wazuh, pfSense, Kali Linux, VirtualBox
 
 [Home SOC lab](https://github.com/MateuszZalew/home-SIEM-lab)
 
 ### 🔎 Malware Traffic Analysis - Wireshark
-Network traffic investigation using Wireshark to analyze PCAP files, identify suspicious activity, and extract security indicators.
+Network traffic investigation using Wireshark to analyze PCAP files, identify suspicious activity, and extract security indicators.</br>
 **Tech:** Wireshark, PCAP Analysis, Network Forensics
 
 [Malware Traffic Analysis](https://github.com/MateuszZalew/malware-traffic-analysis)
