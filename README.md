@@ -6,6 +6,7 @@ After several years of working with web technologies, I decided to transition in
 
 ## 📘 Currently Learning
 
+- Windows & Active Directory Administration
 - SOC Analyst Skills
 - Network Traffic Analysis
 - Digital Forensics
@@ -13,6 +14,14 @@ After several years of working with web technologies, I decided to transition in
 - Threat Detection & Analysis
 
 ## Projects
+
+### 🖥️ Active Directory Home Lab - Windows Server 2022
+
+Hands-on Active Directory environment demonstrating domain administration, user and group management, Group Policy, account lockout, shared folder permissions, RSAT, and PowerShell automation.
+
+**Tech:** Windows Server 2022, Windows 11, Active Directory, Group Policy, PowerShell, RSAT, SMB, VirtualBox
+
+[Active Directory Home Lab](https://github.com/MateuszZalew/active-directory-home-lab)
 
 ### 🛡️ Home SOC Lab - Wazuh + pfSense + Kali Linux
 Security monitoring environment with centralized logging, custom Wazuh decoders, detection rules, and firewall event analysis.</br>
@@ -33,6 +42,7 @@ Network traffic investigation using Wireshark to analyze PCAP files, identify su
 - Wazuh
 - Windows
 - Linux
+- Active Directory
 
 ### Web Development
 - TypeScript
