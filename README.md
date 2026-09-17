@@ -1,6 +1,6 @@
 # Hello 👋
 
-I'm Mateusz, a Frontend Developer transitioning into Cybersecurity, with a focus on SOC and security monitoring.
+I'm Mateusz, a Frontend Developer with an IT background, currently transitioning into Cybersecurity and expanding my practical skills across IT support, Windows administration, and security.
 
 After several years of working with web technologies, I decided to transition into Cybersecurity and develop my skills in this field. I recently earned the CompTIA Security+ certification and I'm continuing to develop my cybersecurity skills through both theoretical learning and practical experience gained from hands-on labs and personal projects, which you can find in my [Projects](#projects).
 
